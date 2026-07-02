@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Apple Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2> Apple Store</h2>
+
+
+<ul>
+<li>Home</li>
+<li>iPhone</li>
+<li>Mac</li>
+<li>iPad</li>
+</ul>
+
+
+<input id="search" placeholder="Search Product">
+
+
+<button onclick="login()">Login</button>
+
+
+<button onclick="darkMode()">🌙</button>
+
+
+<a href="cart.html">
+🛒 Cart (<span id="count">0</span>)
+</a>
+
+
+</nav>
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+<h1 id="title">
+iPhone 16 Pro
+</h1>
+
+
+<p>
+Powerful. Beautiful. Future.
+</p>
+
+
+<button onclick="addCart('iPhone 16 Pro',120000)">
+Buy Now
+</button>
+
+
+</div>
+
+
+<img id="slideImg"
+src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800">
+
+
+</section>
+
+
+
+
+<h1 class="heading">
+Latest Products
+</h1>
+
+
+
+<section class="products">
+
+
+
+<div class="card">
+
+
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800">
+
+
+<h2>MacBook Pro</h2>
+
+
+<h3>₹199900</h3>
+
+
+<button onclick="addCart('MacBook Pro',199900)">
+Add Cart
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800">
+
+
+<h2>iPad Pro</h2>
+
+
+<h3>₹99900</h3>
+
+
+<button onclick="addCart('iPad Pro',99900)">
+Add Cart
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<img src="https://images.unsplash.com/photo-1544117518-2b1d2f5b7c90?w=800">
+
+
+<h2>Apple Watch</h2>
+
+
+<h3>₹46900</h3>
+
+
+<button onclick="addCart('Apple Watch',46900)">
+Add Cart
+</button>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<div id="loginBox">
+
+
+<div class="login">
+
+
+<h2>Login</h2>
+
+
+<input placeholder="Email">
+
+
+<input placeholder="Password">
+
+
+<button onclick="closeLogin()">
+Submit
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+<h2>Apple Store</h2>
+
+<p>Premium shopping experience</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
